@@ -11,19 +11,30 @@
           </div>
           <div class="profile-info">
             <h1>Storm Laan</h1>
-            <p class="role">Software & Hardware Developer | Oprichter Olytech.</p>
-            <p>
-              Ik ben gepassioneerd door het bouwen van complete oplossingen — van de fysieke
-              hardware en PCB-ontwerpen tot de backend-systemen en webinterfaces. Met ervaring in
-              onder andere Vue.js, Rust, microcontrollers en 3D-ontwerp vind ik het leuk om ideeën
-              om te zetten in werkende projecten. Daarnaast beheer ik mijn eigen servers om
-              applicaties en websites zelf te hosten.
+            <p class="role">Software Developer &amp; Hardware Enthusiast | Oprichter Olytech</p>
+            <p class="bio">
+              Praktisch ingestelde en leergierige developer met een unieke combinatie van software-
+              en hardwarekennis. Met een afgeronde MBO 4-opleiding Software Development, een
+              achtergrond in elektrotechniek en ruime ervaring in 3D-ontwerp en PCB-design bouw ik
+              graag dingen die écht werken: van webapplicaties in Vue 3 en REST API's in Rust (Axum)
+              tot zelfontworpen printplaten en eigen servers.
             </p>
 
             <div class="contact-chips">
-              <a href="mailto:vlekkie.storm@gmail.com" class="chip">✉️ stormlaan@icloud.com</a>
+              <a href="mailto:storm@olytech.nl" class="chip">✉️ storm@olytech.nl</a>
               <a href="tel:0651479557" class="chip">📞 06 51479557</a>
-              <a href="/docs/cv-storm.pdf" class="chip" target="_blank">📄 CV</a>
+              <a href="https://stormlaan.nl" class="chip" target="_blank" rel="noopener">
+                🌐 stormlaan.nl
+              </a>
+              <a
+                href="https://github.com/olytech-official"
+                class="chip"
+                target="_blank"
+                rel="noopener"
+              >
+                💻 GitHub
+              </a>
+              <a href="/docs/storm-cv.pdf" class="chip" target="_blank" rel="noopener"> 📄 CV </a>
               <span class="chip">📍 Nieuwe Niedorp</span>
               <span class="chip">🚗 Rijbewijs B</span>
             </div>
@@ -37,53 +48,63 @@
       <div class="container grid-2col">
         <!-- Werkervaring -->
         <div class="cv-block">
-          <h2>Werk & Stage Ervaring</h2>
+          <h2>Werk &amp; Stage Ervaring</h2>
           <div class="timeline">
             <div class="timeline-item">
-              <span class="date">Opdracht</span>
-              <h3>Project Ontwikkelaar — FBE Noord-Holland</h3>
+              <span class="date">2024 — Opdracht</span>
+              <h3>Webdeveloper — FBE Noord-Holland</h3>
               <p class="description">
-                Ontwikkeling van de publieke website
+                Ontwikkeling van het publieke platform
                 <a href="https://telgebieden.nl/" target="_blank" rel="noopener">telgebieden.nl</a>
-                en een intern dashboard voor valwild-registratie.
+                en bouw van een besloten webapplicatie voor het registreren van valwild.
               </p>
             </div>
 
             <div class="timeline-item">
-              <span class="date">Opdracht</span>
+              <span class="date">2024 — Opdracht</span>
               <h3>AI Developer — Digital Card Solutions (DCS)</h3>
               <p class="description">
-                Onderzoek naar de ontwikkeling van een AI-model voor het automatisch classificeren
-                van dieren. Het project bleek door technische complexiteit niet haalbaar, maar
-                diende als een waardevol leertraject op het gebied van AI en data.
+                Ontwikkeling van een AI-model voor het automatisch classificeren van dieren.
               </p>
             </div>
 
             <div class="timeline-item">
               <span class="date">2024</span>
-              <h3>Software Stagiair — KIKSAUS</h3>
-              <p class="description">Bewerken en maken van websites in php, vue3 en SCSS.</p>
+              <h3>Stagiair Webdevelopment — KIKSAUS</h3>
+              <p class="description">
+                Ontwikkelen en onderhouden van websites met behulp van PHP, Vue 3 en SCSS.
+              </p>
             </div>
 
             <div class="timeline-item">
-              <span class="date">2022 — 2024</span>
-              <h3>Assemblage & Hardware Technicus — Miniot Schagen</h3>
+              <span class="date">Juli 2022 — 2024</span>
+              <h3>Productiemedewerker Techniek — Miniot, Schagen</h3>
               <p class="description">
-                Klaarmaken van motoren en assembleren van moederborden voor hoogwaardige
-                platenspelers.
+                Assembleren van moederborden en prepareren van motoren voor hoogwaardige
+                platenspelers (bijbaan op vrije schooldagen).
               </p>
             </div>
 
             <div class="timeline-item">
               <span class="date">2023</span>
-              <h3>Software Stagiair — VWE</h3>
-              <p class="description">Bewerken van website-templates in HTML en CSS.</p>
+              <h3>Stagiair Webdevelopment — VWE</h3>
+              <p class="description">Aanpassen en stylen van website-templates in HTML en CSS.</p>
             </div>
 
             <div class="timeline-item">
-              <span class="date">2021 — 2022</span>
-              <h3>Stagiair — CPJ Techniek</h3>
-              <p class="description">Verspanen op CNC-machines, ontbramen, zagen en assemblage.</p>
+              <span class="date">2021</span>
+              <h3>
+                Stagiair Metaal &amp; Techniek — CPJ Techniek &amp; Uitgeest Mechanische Industrie
+              </h3>
+              <p class="description">
+                Bedienen van CNC-machines, zagen, ontbramen en assembleren van metalen onderdelen.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="date">2018 — 2021</span>
+              <h3>Krantenbezorger</h3>
+              <p class="description">Zelfstandig bezorgen van ochtend- en weekendkranten.</p>
             </div>
           </div>
         </div>
@@ -93,74 +114,82 @@
           <h2>Opleidingen</h2>
           <div class="timeline">
             <div class="timeline-item">
-              <span class="date">2025 — 2026</span>
-              <h3>HBO Elektrotechniek (Voltijd) (Gestopt)</h3>
-              <span class="location">Hogeschool Inholland Alkmaar</span>
+              <span class="date">2025 — Okt. 2026</span>
+              <h3>HBO Elektrotechniek (Voltijd) — Niet afgerond</h3>
+              <span class="location">Hogeschool Inholland, Alkmaar</span>
               <p class="description">
-                Diepgaande kennis opgebouwd over PCB-ontwerp, schema-tekenen en elektronische
-                componenten.
+                Kennis opgedaan van elektronische componenten en het ontwerpen van printplaten
+                (PCB's).
               </p>
             </div>
 
             <div class="timeline-item">
               <span class="date">2022 — 2025</span>
-              <h3>MBO 4 Software Developer</h3>
-              <span class="location">VONK Schagen</span>
+              <h3>MBO 4 Software Developer — Diploma behaald</h3>
+              <span class="location">VONK (ROC Schagen)</span>
               <p class="description">
-                Webapplicaties gebouwd met PHP, JavaScript, HTML, CSS en MySQL. Gewerkt met Agile
-                methodieken (Trello, Figma, Git).
+                Full-stack webontwikkeling met PHP, JavaScript, HTML, CSS en MySQL. Projectmatig
+                werken met GitHub, Figma en Trello.
               </p>
-              <a href="/docs/Mbo Middelbaar beroepsonderwijs.pdf" target="_blank">Diploma ></a>
+              <a href="/docs/Mbo Middelbaar beroepsonderwijs.pdf" target="_blank" rel="noopener">
+                Diploma &gt;
+              </a>
             </div>
 
             <div class="timeline-item">
               <span class="date">2018 — 2022</span>
-              <h3>VMBO Kader (Cum Laude)</h3>
-              <span class="location">Regius College Schagen</span>
+              <h3>VMBO Kader — Cum laude geslaagd</h3>
+              <span class="location">Regius College, Schagen</span>
               <p class="description">
-                Gespecialiseerd in Produceren, Installeren & Energie. Ervaring opgedaan met
-                SolidWorks (3D printen), CNC-draaibanken en robot-programmering.
+                Specialisatie Produceren, Installeren &amp; Energie. 3D-modelleren in SolidWorks en
+                3D-printen van eigen ontwerpen, programmeren van een CNC-draaibank op basis van
+                coördinaten en robotica.
               </p>
-              <a href="/docs/Storm diploma cum laude VMBO.pdf" target="_blank">Diploma ></a>
+              <a href="/docs/Storm diploma cum laude VMBO.pdf" target="_blank" rel="noopener">
+                Diploma &gt;
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Vaardigheden & Passies -->
+    <!-- Vaardigheden & Projecten -->
     <section class="skills-hobbies-section">
       <div class="container">
-        <h2>Expertise & Hobby's</h2>
+        <h2>Vaardigheden &amp; Projecten</h2>
         <div class="cards-grid">
           <div class="card">
-            <h3>Schematic & PCB Design</h3>
+            <h3>Backend, API's &amp; Web</h3>
             <p>
-              Zelfstandig uittekenen van scheSchema's, PCB layout ontwerp en bestellen van custom
-              printplaten.
+              Rust (Axum, JWT/refresh tokens, password hashing, WebSockets), PHP, JavaScript, Vue 3,
+              HTML5, CSS3 / SCSS, MySQL en S3-storage. O.a. toegepast in het modulaire pakket
+              <strong>Olybase</strong> en communicatieplatform <strong>OlyHub</strong>.
             </p>
           </div>
 
           <div class="card">
-            <h3>3D CAD & Prototyping</h3>
+            <h3>PCB, Schematic &amp; Hardware</h3>
             <p>
-              Modelleren in Fusion 360 en SolidWorks. Ontwerpen van functionele onderdelen en
-              behuizingen (o.a. custom game-controllers).
+              Zelfstandig uittekenen van elektronische schema's (o.a. USB-C hub en RP2040 game
+              controller), ontwerpen en laten produceren van PCB's, custom handheld-concept en
+              PC-building.
             </p>
           </div>
 
           <div class="card">
-            <h3>Software & Web Development</h3>
+            <h3>3D CAD &amp; Productie</h3>
             <p>
-              Ervaring met Vue 3, TypeScript, SCSS, Rust, PHP, HTML/CSS en MySQL databasebeheer.
+              3D-ontwerpen in Fusion 360 en SolidWorks, 3D-printen van eigen ontwerpen en
+              controllers, en ervaring met CNC-bewerking.
             </p>
           </div>
 
           <div class="card">
-            <h3>Systems & Servers</h3>
+            <h3>Servers, Infra &amp; Tools</h3>
             <p>
-              Eigen servers beheren voor hosting en applicaties met behulp van Ubuntu Server en
-              Proxmox VE.
+              Beheer van eigen Ubuntu-servers, virtualisatie met Proxmox en HexOS voor het hosten
+              van websites en projecten. Ervaring met Git / GitHub, Figma en Trello.
             </p>
           </div>
         </div>
@@ -198,10 +227,16 @@
   }
 
   .profile-image img {
-    width: 600px;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
     object-fit: cover;
     border-radius: 12px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+
+    @media (min-width: 768px) {
+      width: 320px;
+    }
   }
 
   .profile-info {

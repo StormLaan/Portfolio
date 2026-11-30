@@ -10,7 +10,7 @@ import Nav from '@/components/nav.vue'
       </div>
       <div class="nav-buttons-section">
         <!--        <RouterLink to="/projects" active-class="selected">Projects</RouterLink>-->
-        <RouterLink to="/about" active-class="selected">About</RouterLink>
+        <RouterLink to="/about" active-class="selected">About / CV</RouterLink>
       </div>
     </Nav>
 
